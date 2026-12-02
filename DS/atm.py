@@ -72,8 +72,8 @@ class Atm():
                self.__balance=self.__balance-amount
                print('withdraw successfully')
            else:
-                print("gareeb gareeb")
+                print("Unsufficient balance")
         else:
-            print('chor chor')
+            print("Wrong Pin")
         self.menu()
 obj=Atm()

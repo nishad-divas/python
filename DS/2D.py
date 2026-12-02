@@ -53,7 +53,7 @@ class Line:
 
         
 l1=Line(1,3,-2)
-l2=Line(-1,3,0)
+l2=Line(-1,3,2)
 print(l1)
 print(l2)
 print(l1.intersection(l2))

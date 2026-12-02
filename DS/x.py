@@ -1,5 +1,2 @@
-class Persion:
-    def __init__(self,name,gender):
-        self.name = name
-        self.gender=gender
-        
+for i in range(1,11):
+    print(i)
